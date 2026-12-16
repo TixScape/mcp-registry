@@ -1,0 +1,16 @@
+name: tixscape
+type: remote
+meta:
+  category: search
+  tags:
+    - search
+    - tickets
+    - events
+    - remote
+about:
+  title: TixScape
+  description: Compare ticket prices across retailers and find the lowest all-in price for concerts, sports, theater and comedy
+  icon: https://www.google.com/s2/favicons?domain=tixscape.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://tixscape.com/mcp
